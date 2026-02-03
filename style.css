@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+:root{
+    --purple : #7C19EE ;
+    --white100 : #FFFFFF;
+    --white75 : #FAFAF9;
+    --white50 : #F2EAFD;
+    --white25 : #E5EAF0;
+    --blackblue75 : #20293A;
+    --blackblue100 : #394150;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sora;
+}
+.body{
+    height: 100vh;
+}
+.card{
+    width: 368px;
+    margin:auto;
+    margin-top: 164px;
+    border-radius: 1rem;
+    box-shadow: 11px 14px 12px 0px var(--white25);
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 16px 16px 20px 16px ;
+}
+.container img{
+    border-radius: 1rem;
+}
+.container img + p{
+    width: 63px;
+    height: 25px;
+    font-size: 0.625rem;
+    font-weight: 800;
+    position: relative;
+    text-align: center;
+    color: var(--purple);
+    margin: 16px 6px 16px 0;
+}
+
+.container img + p::before{
+    content: "";
+    width: 60px;
+    height: 25px;
+    background-color: var(--white50);
+    position: absolute;
+    border-radius: 2rem;
+    top: -24%;
+    left: 3%;
+    z-index: -1;
+}
+h2{
+    font-size: 1.125rem;
+    padding-bottom: 6px;
+}
+h2 + p{
+    color: var(--blackblue100);
+    font-size: .9rem;
+    padding-bottom: 20px;
+    line-height: 1.8;
+}
+.container p:last-child{
+    height: 44px;
+    display: flex;
+    align-items: end;
+    color: var(--blackblue100);
+    position: relative;
+}
+
+.container p:last-child::before{
+    content: "";
+    background-color: var(--white25);
+    width: calc(100% + 32px);
+    height: 1.5px;
+    position: absolute;
+    top: 0%;
+    left: -4.5%;
+}
+
+
+
+
+
